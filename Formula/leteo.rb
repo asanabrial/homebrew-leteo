@@ -7,28 +7,28 @@
 class Leteo < Formula
   desc "Local-first persistent memory for AI coding agents"
   homepage "https://github.com/asanabrial/leteo"
-  version "0.6.0"
+  version "0.6.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/asanabrial/leteo/releases/download/v0.6.0/leteo-v0.6.0-aarch64-apple-darwin.tar.gz"
-      sha256 "da4eb921e1b84987f55d7d7dce4b5a2df808f3310200f6c885a5e6e103d6dce9"
+      url "https://github.com/asanabrial/leteo/releases/download/v0.6.1/leteo-v0.6.1-aarch64-apple-darwin.tar.gz"
+      sha256 "b173890f781cda769ed3e1221434a10fc8ab1fb0ced0d46e8972b379b54d14ab"
     end
     on_intel do
-      url "https://github.com/asanabrial/leteo/releases/download/v0.6.0/leteo-v0.6.0-x86_64-apple-darwin.tar.gz"
-      sha256 "bf2e506e1b078313ca761cb3b0d5bfa3ff77f98059833ef1fbf22c6345f10c26"
+      url "https://github.com/asanabrial/leteo/releases/download/v0.6.1/leteo-v0.6.1-x86_64-apple-darwin.tar.gz"
+      sha256 "0b8f1bd9153e955c9d64fb41d07f57924e975f59237341b8c306320f54bbf8c0"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/asanabrial/leteo/releases/download/v0.6.0/leteo-v0.6.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "b4662ba580e16ca6fafae484bbdeedb3de8bcf20d58cd6fb30e377b33d4560c4"
+      url "https://github.com/asanabrial/leteo/releases/download/v0.6.1/leteo-v0.6.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7b89ac07bb4411b2d40d852d82d94079934119d0e8194f23ef2108198b29174f"
     end
     on_intel do
-      url "https://github.com/asanabrial/leteo/releases/download/v0.6.0/leteo-v0.6.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "68bb20a88b108a08b7a17859a3e1ff7cb01dbb098c7922067267dfaf589179b3"
+      url "https://github.com/asanabrial/leteo/releases/download/v0.6.1/leteo-v0.6.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "dea7344bac0af07fb89ebbbb2e19ce969c278a8b76c2ab94acdef52a75b4d59b"
     end
   end
 
